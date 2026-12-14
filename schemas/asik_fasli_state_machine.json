@@ -1,0 +1,148 @@
+{
+  "protocol_name": "Asik_Atismasi_Fasil_Protokolu",
+  "version": "1.0.0",
+  "description": "Anadolu aşıklık geleneğinde sözlü doğaçlama fasıllarının işleyişini ve geçiş kurallarını modelleyen durum makinesi.",
+  "constraints": {
+    "rhyme_lock": "İlk dörtlükte açılan 'ayak' (kafiye + redif), rakip aşık yeni bir ayak açana kadar değişemez.",
+    "meter": "Hece ölçüsü (genellikle 11'li 6+5/4+4+3 veya 8'li 4+4 kalıp) fasıl boyunca korunmalıdır.",
+    "termination_token": "Mahlas / Tapşırma (Şairin son dörtlükte kendi adını zikretmesi).",
+    "improvisation_mode": "İrticalen (anlık doğaçlama); önceden yazılmış kağıttan okuma protokol ihlalidir.",
+    "etiquette": "Kişisel hakaret yasaktır; taşlama yalnızca sanat, bilgi ve gelenek çerçevesinde yapılır."
+  },
+  "states": [
+    {
+      "id": "STATE_01_HOSLAMA",
+      "name": "Hoşlama ve Merhabalaşma",
+      "protocol_analog": "Handshake / Session Initiation",
+      "tension_level": "low",
+      "description": "Meclise, dinleyicilere ve rakibe saygı sunumu; sazın akort edilmesi ve ortamın ısıtılması.",
+      "techniques": ["Selamlama", "Güzelleme", "Hal-hatır sorma"],
+      "next_states": ["STATE_02_HATIRLATMA", "STATE_03_TEKELLUM"]
+    },
+    {
+      "id": "STATE_02_HATIRLATMA",
+      "name": "Usta Malı / Hatırlatma",
+      "protocol_analog": "Context Loading / Ancestor Invocation",
+      "tension_level": "low-medium",
+      "description": "Geçmiş usta aşıkların (Karacaoğlan, Emrah, Pir Sultan, Sümmani) deyişleriyle geleneğe bağlanma.",
+      "techniques": ["Usta malı deyiş", "Divan / Kalem şuarası açılışı"],
+      "next_states": ["STATE_03_TEKELLUM"]
+    },
+    {
+      "id": "STATE_03_TEKELLUM",
+      "name": "Tekellüm (Ana Söz Düellosu)",
+      "protocol_analog": "Active Data Exchange / Ping-Pong",
+      "tension_level": "medium-high",
+      "description": "Karşılıklı soru-cevap, taşlama, öğüt ve hikmet yarışı. Açılan ayak kilitlidir.",
+      "techniques": ["Soru-cevap", "Taşlama", "Dedim-dedi", "Ayak döndürme"],
+      "next_states": ["STATE_04_MUAMMA", "STATE_05_DARALTMA", "STATE_06_UGURLAMA"]
+    },
+    {
+      "id": "STATE_04_MUAMMA",
+      "name": "Muamma ve Bağlama",
+      "protocol_analog": "Challenge-Response Authentication",
+      "tension_level": "high",
+      "description": "Dini, tasavvufi, tarihi veya doğaya dair sembolik bilmecelerle rakibin ilmini ve irfanını sınama.",
+      "techniques": ["Muamma asma", "Lügaz", "Menzile / Bağlama"],
+      "next_states": ["STATE_03_TEKELLUM", "STATE_05_DARALTMA", "STATE_06_UGURLAMA"]
+    },
+    {
+      "id": "STATE_05_DARALTMA",
+      "name": "Daraltma (Lebdeğmez / Harf Kısıtı)",
+      "protocol_analog": "Stress Test / Bandwidth Constraint",
+      "tension_level": "peak",
+      "description": "Belirli seslerin (b, p, m, f, v) yasaklandığı veya dar kafiyelere geçildiği yüksek zorluklu final evresi.",
+      "techniques": ["Lebdeğmez (dudak değmez)", "Dar ayak (tek sesli kafiye)", "Zincirleme"],
+      "next_states": ["STATE_06_UGURLAMA"]
+    },
+    {
+      "id": "STATE_06_UGURLAMA",
+      "name": "Mahlas ve Uğurlama",
+      "protocol_analog": "Graceful Shutdown / Session Close",
+      "tension_level": "resolved",
+      "description": "Mahlasların (tapşırma) söylenmesi, rekabetin sona erdirilmesi ve barış-helallik kapanışı.",
+      "techniques": ["Tapşırma", "Dua / Hayır temenni", "Helalleşme"],
+      "next_states": []
+    }
+  ],
+  "transitions": [
+    {
+      "from": "STATE_01_HOSLAMA",
+      "to": "STATE_02_HATIRLATMA",
+      "trigger": "Meclis ısındıktan sonra geleneğe saygı göstermek istendiğinde",
+      "guard": "Meclis selamlanmış olmalıdır"
+    },
+    {
+      "from": "STATE_01_HOSLAMA",
+      "to": "STATE_03_TEKELLUM",
+      "trigger": "Aşıklardan biri doğrudan ilk ayağı açtığında",
+      "guard": "Ayak kafiye ve redifi belirlenmiş olmalıdır"
+    },
+    {
+      "from": "STATE_02_HATIRLATMA",
+      "to": "STATE_03_TEKELLUM",
+      "trigger": "Usta malı deyiş tamamlanıp doğaçlamaya geçildiğinde",
+      "guard": "İrticalen yeni ayak açılmış olmalıdır"
+    },
+    {
+      "from": "STATE_03_TEKELLUM",
+      "to": "STATE_04_MUAMMA",
+      "trigger": "Aşık rakibini bilgi/bilmece ile sınamaya karar verdiğinde",
+      "guard": "Önceki ayakta denklik bozulmamış olmalıdır"
+    },
+    {
+      "from": "STATE_04_MUAMMA",
+      "to": "STATE_03_TEKELLUM",
+      "trigger": "Muamma çözüldükten sonra yeni konuyla atışma sürdüğünde",
+      "guard": "Bilmece doğru yanıtlanmış olmalıdır"
+    },
+    {
+      "from": "STATE_03_TEKELLUM",
+      "to": "STATE_05_DARALTMA",
+      "trigger": "Atışma kızışıp üstünlük kanıtı gerektiğinde",
+      "guard": "Her iki aşık da tekellümde yenilmemiş olmalıdır"
+    },
+    {
+      "from": "STATE_04_MUAMMA",
+      "to": "STATE_05_DARALTMA",
+      "trigger": "Muamma sonrası nihai teknik sınamaya geçildiğinde",
+      "guard": "Kısıt kuralı (örn. lebdeğmez iğnesi) ilan edilmiş olmalıdır"
+    },
+    {
+      "from": "STATE_05_DARALTMA",
+      "to": "STATE_06_UGURLAMA",
+      "trigger": "Aşıklardan biri mat olduğunda veya süre dolduğunda",
+      "guard": "Karşılıklı mahlas söylenmelidir"
+    },
+    {
+      "from": "STATE_03_TEKELLUM",
+      "to": "STATE_06_UGURLAMA",
+      "trigger": "Ortak rıza ile barışçıl kapanış seçildiğinde",
+      "guard": "Son dörtlükte tapşırma yapılmalıdır"
+    },
+    {
+      "from": "STATE_04_MUAMMA",
+      "to": "STATE_06_UGURLAMA",
+      "trigger": "Rakip muammayı çözemeyip yenilgiyi kabul ettiğinde",
+      "guard": "Çözüm açıklanıp mahlas ile kapatılmalıdır"
+    }
+  ],
+  "daraltma_modes": {
+    "lebdegmez": {
+      "description": "Dudakların birbirine veya dişlere değmesini gerektiren ünsüzlerin yasaklanması (dudak arasına toplu iğne konur).",
+      "forbidden_phonemes": ["b", "p", "m", "f", "v"]
+    },
+    "elifname": {
+      "description": "Her dize veya dörtlüğün alfabenin sıradaki harfiyle başlatılması kısıtı.",
+      "constraint_type": "acrostic_alphabetical"
+    },
+    "satranc": {
+      "description": "Dize içi ve dize sonu çapraz kafiye örgüsüyle okunan karmaşık ölçü biçimi.",
+      "constraint_type": "internal_cross_rhyme"
+    },
+    "dedim_dedi": {
+      "description": "Her dörtlüğün sabit diyalog kalıbı ('Dedim... Dedi...') içinde örülmesi.",
+      "constraint_type": "dialogic_template"
+    }
+  }
+}

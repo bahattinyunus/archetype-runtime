@@ -1,0 +1,441 @@
+{
+  "schema_name": "Propp_31_Anlati_Islevi",
+  "version": "1.0.0",
+  "source": "Vladimir Propp, Masalın Biçimbilimi (Morphology of the Folktale, 1928)",
+  "total_functions": 31,
+  "initial_situation": {
+    "symbol": "α (alpha)",
+    "name_tr": "Başlangıç Durumu",
+    "description": "Aile üyelerinin veya kahramanın tanıtıldığı, henüz çatışmanın başlamadığı denge hali.",
+    "turkish_folklore_examples": [
+      "Kerem ile Aslı: Keşiş ile Şahın yan yana yaşaması ve çocuklarının doğumu.",
+      "Tahir ile Zühre: Padişah ile vezirin aynı gün çocuk sahibi olması ve beşik kertmesi.",
+      "Dede Korkut: Bayındır Han'ın yılda bir kez toy verip Oğuz beylerini ağırlaması."
+    ]
+  },
+  "dramatis_personae": [
+    {
+      "sphere_id": 1,
+      "role_tr": "Saldırgan (Kötü Kişi)",
+      "role_en": "The Villain",
+      "functions_covered": ["A", "H", "Pr"],
+      "turkish_archetypes": ["Zalim Bey", "Bolu Beyi", "Kara Keşiş", "Cadı / Dev", "Arap Vezir"]
+    },
+    {
+      "sphere_id": 2,
+      "role_tr": "Bağışçı (Sağlayıcı)",
+      "role_en": "The Donor",
+      "functions_covered": ["D", "F"],
+      "turkish_archetypes": ["Pir / Aksakallı İhtiyar", "Bade Sunan Derviş", "Hızır Aleyhisselam", "Kocakarı"]
+    },
+    {
+      "sphere_id": 3,
+      "role_tr": "Yardımcı",
+      "role_en": "The Magical Helper",
+      "functions_covered": ["G", "K", "Rs", "N", "T"],
+      "turkish_archetypes": ["Kır At", "Saz", "Allı Turna", "Sofu (Kerem'in yol arkadaşı)", "Dev / Zümrüdüanka"]
+    },
+    {
+      "sphere_id": 4,
+      "role_tr": "Aranan Kişi (Maşuk) ve Babası",
+      "role_en": "The Princess and Her Father",
+      "functions_covered": ["M", "J", "Ex", "Q", "U", "W"],
+      "turkish_archetypes": ["Aslı", "Zühre", "Şirin", "Şahsenem", "Padişah / Katı Baba"]
+    },
+    {
+      "sphere_id": 5,
+      "role_tr": "Gönderen",
+      "role_en": "The Dispatcher",
+      "functions_covered": ["B"],
+      "turkish_archetypes": ["Rüya Gören Padişah", "Haber Getiren Kervancı", "Çaresiz Ana/Baba"]
+    },
+    {
+      "sphere_id": 6,
+      "role_tr": "Kahraman (Aşık / Arayıcı)",
+      "role_en": "The Hero (Seeker or Victim)",
+      "functions_covered": ["C", "↑", "E", "W"],
+      "turkish_archetypes": ["Kerem", "Köroğlu", "Aşık Garip", "Ferhat", "Keloğlan", "Bamsı Beyrek"]
+    },
+    {
+      "sphere_id": 7,
+      "role_tr": "Düzmece (Sahte) Kahraman",
+      "role_en": "The False Hero",
+      "functions_covered": ["C", "↑", "E_neg", "L"],
+      "turkish_archetypes": ["Yalancıoğlu Yaltacık (Dede Korkut)", "Keloğlan'ın büyük ağabeyleri", "Sahte Aşık / Hain Vezir"]
+    }
+  ],
+  "functions": [
+    {
+      "index": 1,
+      "symbol": "β",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Uzaklaşma",
+      "name_en": "Absentation",
+      "description": "Aile üyelerinden biri evden ayrılır (ava gitme, ticaret, ölüm veya gurbet).",
+      "turkish_folklore_examples": [
+        "Kerem ile Aslı: Keşiş'in ailesini alıp gizlice göç etmesi.",
+        "Dede Korkut (Bamsı Beyrek): Bezirganların mal getirmek üzere Rum diyarına çıkması."
+      ]
+    },
+    {
+      "index": 2,
+      "symbol": "γ",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Yasaklama",
+      "name_en": "Interdiction",
+      "description": "Kahramana veya kurban konumundaki kişiye bir yasak konur.",
+      "turkish_folklore_examples": [
+        "Tahir ile Zühre: Padişahın Zühre ile Tahir'in görüşmesini yasaklaması.",
+        "Masallar: 'Kırkıncı odayı sakın açma!' uyarısı."
+      ]
+    },
+    {
+      "index": 3,
+      "symbol": "δ",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Yasağı Çiğneme",
+      "name_en": "Violation",
+      "description": "Konulan yasak ihlal edilir; böylece kötücül gücün sahneye giriş kapısı açılır.",
+      "turkish_folklore_examples": [
+        "Masallar: Şehzadenin kırkıncı odayı açması veya yasak çeşmeden su içmesi.",
+        "Tahir ile Zühre: İki gencin bahçede gizlice buluşmayı sürdürmesi."
+      ]
+    },
+    {
+      "index": 4,
+      "symbol": "ε",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Soruşturma (Bilgi Toplama)",
+      "name_en": "Reconnaissance",
+      "description": "Saldırgan veya casusu, kurbanın zayıf noktasını ya da değerli nesnenin yerini öğrenmeye çalışır.",
+      "turkish_folklore_examples": [
+        "Tahir ile Zühre: Arap kölenin aşıkları gözetleyip padişaha ihbar etmesi.",
+        "Aşık Garip: Rakip Şah Veled'in Garip'in dönüş vaktini soruşturması."
+      ]
+    },
+    {
+      "index": 5,
+      "symbol": "ζ",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Bilgi Edinme",
+      "name_en": "Delivery",
+      "description": "Saldırgan, kurban hakkında ihtiyaç duyduğu sırrı veya bilgiyi elde eder.",
+      "turkish_folklore_examples": [
+        "Dede Korkut (Tepegöz): Basat'ın veya düşmanların zayıf noktasının açığa çıkması.",
+        "Kerem ile Aslı: Keşiş'in Kerem'in Aslı'yı gerçekten sevdiğini ve iz süreceğini anlaması."
+      ]
+    },
+    {
+      "index": 6,
+      "symbol": "η",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Aldatma",
+      "name_en": "Trickery",
+      "description": "Saldırgan kılık değiştirerek, ikna yoluyla ya da büyüyle kurbanını kandırmaya çalışır.",
+      "turkish_folklore_examples": [
+        "Kerem ile Aslı: Keşiş'in Kerem'e söz verip gece yarısı kızı kaçırması.",
+        "Keloğlan Masalları: Köse veya cadının kılık değiştirip kahramanı tuzağa çekmesi."
+      ]
+    },
+    {
+      "index": 7,
+      "symbol": "θ",
+      "phase_tr": "Hazırlık Evresi",
+      "name_tr": "Suça Katılma (Bilmeden Yardım)",
+      "name_en": "Complicity",
+      "description": "Kurban veya ailesi aldanarak farkında olmadan saldırganın planına boyun eğer.",
+      "turkish_folklore_examples": [
+        "Dede Korkut (Bamsı Beyrek): Pay Piçen'in Yaltacık'ın getirdiği sahte kanlı gömleğe inanması.",
+        "Köroğlu: Ruşen Ali'nin babası Yusuf'un Bolu Beyi'nin tuzağına karşı savunmasız kalması."
+      ]
+    },
+    {
+      "index": 8,
+      "symbol": "A / a",
+      "phase_tr": "Düğüm Evresi",
+      "name_tr": "Kötülük veya Eksiklik",
+      "name_en": "Villainy or Lack",
+      "description": "Anlatıyı harekete geçiren temel darbe: Saldırgan zarar verir (A) ya da kahramanda bir eksiklik doğar (a).",
+      "turkish_folklore_examples": [
+        "Köroğlu (A): Bolu Beyi'nin atları beğenmeyip Seyis Yusuf'un gözlerine mil çektirmesi.",
+        "Aşık Garip (a): Babadan kalan mirasın tükenmesi ve Şahsenem için başlık parası eksikliği."
+      ]
+    },
+    {
+      "index": 9,
+      "symbol": "B",
+      "phase_tr": "Düğüm Evresi",
+      "name_tr": "Aracılık (Çağrı / Bağlayıcı An)",
+      "name_en": "Mediation",
+      "description": "Kötülük ya da eksiklik kahramana duyurulur; kahraman yardım için çağrılır veya yola çıkarılır.",
+      "turkish_folklore_examples": [
+        "Aşık hikayeleri: Rüyada pir elinden bade içilerek maşukun gösterilmesi ve aşk görevinin verilmesi.",
+        "Yemen Türküleri: Seferberlik fermanının köye ulaşması."
+      ]
+    },
+    {
+      "index": 10,
+      "symbol": "C",
+      "phase_tr": "Düğüm Evresi",
+      "name_tr": "Karşıt Eyleme Başlama",
+      "name_en": "Beginning Counteraction",
+      "description": "Arayıcı kahraman eksikliği gidermeye veya kötülüğü alt etmeye karar verir.",
+      "turkish_folklore_examples": [
+        "Kerem ile Aslı: Kerem'in sazını omuzlayıp Sofu ile Aslı'nın ardına düşmeyi kabul etmesi.",
+        "Köroğlu: Ruşen Ali'nin Çamlıbel'e çıkıp intikam ve adalet mücadelesi başlatması."
+      ]
+    },
+    {
+      "index": 11,
+      "symbol": "↑",
+      "phase_tr": "Düğüm Evresi",
+      "name_tr": "Yola Çıkış (Ayrılma)",
+      "name_en": "Departure",
+      "description": "Kahraman evini, sılasını terk ederek gurbete ve meçhul eşiğe doğru adım atar.",
+      "turkish_folklore_examples": [
+        "Aşık Garip: Garip'in Tiflis'ten Halep ve Erzurum yollarına gurbete çıkması.",
+        "Kerem ile Aslı: İsfahan'dan Anadolu'ya uzanan uzun ayrılık yolculuğu."
+      ]
+    },
+    {
+      "index": 12,
+      "symbol": "D",
+      "phase_tr": "Bağışçı ve Sınav Evresi",
+      "name_tr": "Bağışçının İlk İşlevi (Sınama)",
+      "name_en": "First Function of the Donor",
+      "description": "Kahraman, büyülü nesneyi veya sırrı elde etmeden önce bir sınava, soruya ya da merhamet testine tabi tutulur.",
+      "turkish_folklore_examples": [
+        "Halk hikayeleri: Kırklar meclisinde veya pınar başında ihtiyar dervişin aşığa bilmece sorması.",
+        "Keloğlan: Yoldaki aç kocakarıya ekmeğini bölüp vermesi."
+      ]
+    },
+    {
+      "index": 13,
+      "symbol": "E",
+      "phase_tr": "Bağışçı ve Sınav Evresi",
+      "name_tr": "Kahramanın Tepkisi",
+      "name_en": "Hero's Reaction",
+      "description": "Kahraman bağışçının sınavına olumlu (veya sahte kahraman gibi olumsuz) tepki verir.",
+      "turkish_folklore_examples": [
+        "Aşık Garip: Garip'in sazıyla ve doğaçlama deyişleriyle piri ikna etmesi.",
+        "Dede Korkut: Boğaç Han'ın veya Kan Turalı'nın tehlike anında cesaret ve vefa göstermesi."
+      ]
+    },
+    {
+      "index": 14,
+      "symbol": "F",
+      "phase_tr": "Bağışçı ve Sınav Evresi",
+      "name_tr": "Büyülü Nesnenin Alınması",
+      "name_en": "Receipt of a Magical Agent",
+      "description": "Sınavı geçen kahramana büyülü güç, silah, hayvan ya da sanat yetisi verilir.",
+      "turkish_folklore_examples": [
+        "Aşıklık geleneği: Bade içme sonucu doğaçlama şiir ve saz çalma yeteneğinin (hak aşıklığı) bahşedilmesi.",
+        "Köroğlu: Arslan Baba veya Bengi Suyu köpüğü ile ölümsüzlük/kuvvet ve Kır At'ın kazanılması."
+      ]
+    },
+    {
+      "index": 15,
+      "symbol": "G",
+      "phase_tr": "Çatışma ve Dönüşüm Evresi",
+      "name_tr": "Mekan Değiştirme (İki Krallık Arası Yolculuk)",
+      "name_en": "Guidance / Spatial Transference",
+      "description": "Kahraman, aranan nesnenin veya maşukun bulunduğu uzak diyara ulaştırılır.",
+      "turkish_folklore_examples": [
+        "Aşık Garip: Hızır'ın Garip'i Kır At'ın terkisinde Halep'ten Tiflis'e bir gecede ulaştırması.",
+        "Kerem ile Aslı: Aşılamaz dağları ve ırmakları Kerem'in sazının nefesiyle aşması."
+      ]
+    },
+    {
+      "index": 16,
+      "symbol": "H",
+      "phase_tr": "Çatışma ve Dönüşüm Evresi",
+      "name_tr": "Çatışma (Doğrudan Mücadele)",
+      "name_en": "Struggle",
+      "description": "Kahraman ile saldırgan ya da engelleyici otorite yüz yüze çarpışır (kılıçla veya sözle).",
+      "turkish_folklore_examples": [
+        "Köroğlu: Çamlıbel'de Bolu Beyi'nin ordularıyla meydan savaşı.",
+        "Aşık Atışması: Kahvehanede rakip aşıkla daraltma ve muamma düellosu."
+      ]
+    },
+    {
+      "index": 17,
+      "symbol": "J",
+      "phase_tr": "Çatışma ve Dönüşüm Evresi",
+      "name_tr": "Damgalanma (İz Bırakma)",
+      "name_en": "Branding",
+      "description": "Kahraman mücadele sırasında bedensel bir yara, nişan, yüzük ya da sembolik bir mühür alır.",
+      "turkish_folklore_examples": [
+        "Bamsı Beyrek: Banıçiçek ile nişan yüzüğünün değiştirilmesi.",
+        "Kerem ile Aslı: Kerem'in bağrından çıkan ateşin veya otuz iki dişinin dökülmesinin nişanesi."
+      ]
+    },
+    {
+      "index": 18,
+      "symbol": "I",
+      "phase_tr": "Çatışma ve Dönüşüm Evresi",
+      "name_tr": "Zafer (Saldırganın Yenilmesi)",
+      "name_en": "Victory",
+      "description": "Saldırgan yenilir, kovulur ya da söz düellosunda susturulur.",
+      "turkish_folklore_examples": [
+        "Köroğlu: Bolu Beyi'nin yenilip esir alınması.",
+        "Ferhat ile Şirin: Ferhat'ın Elma Dağı'nı külüngüyle yarıp suyu şehre akıtması."
+      ]
+    },
+    {
+      "index": 19,
+      "symbol": "K",
+      "phase_tr": "Çatışma ve Dönüşüm Evresi",
+      "name_tr": "Başlangıçtaki Kötülüğün/Eksikliğin Giderilmesi",
+      "name_en": "Liquidation of Lack",
+      "description": "Düğüm noktasında doğan eksiklik kapatılır, esir kurtarılır veya sıla hasreti diner.",
+      "turkish_folklore_examples": [
+        "Aşık Garip: Garip'in kazandığı servet ve itibar ile Tiflis'e varıp Şahsenem'i alması.",
+        "Dede Korkut (Uşun Koca Oğlu Segrek): Egrek'in kaleden kurtarılması."
+      ]
+    },
+    {
+      "index": 20,
+      "symbol": "↓",
+      "phase_tr": "Dönüş ve Tanınma Evresi",
+      "name_tr": "Geri Dönüş",
+      "name_en": "Return",
+      "description": "Kahraman gurbetteki sınavları tamamladıktan sonra memleketine/sılasına doğru dönüş yoluna girer.",
+      "turkish_folklore_examples": [
+        "Bamsı Beyrek: On altı yıllık esaretten sonra Bayburt Hisarı'ndan Oğuz eline dönüş.",
+        "Aşık Garip: Yedi yıllık gurbetten sonra düğün gününe yetişmek üzere dönüş."
+      ]
+    },
+    {
+      "index": 21,
+      "symbol": "Pr",
+      "phase_tr": "Dönüş ve Tanınma Evresi",
+      "name_tr": "Takip / Kovalanma",
+      "name_en": "Pursuit",
+      "description": "Saldırgan veya yandaşları dönen kahramanı yakalamak için peşine düşer.",
+      "turkish_folklore_examples": [
+        "Kerem ile Aslı: Keşiş'in sürekli şehir değiştirerek Kerem'in izini kesmeye çalışması.",
+        "Masallar: Dev anasının veya ejderhanın kaçan şehzadeyi kovalaması."
+      ]
+    },
+    {
+      "index": 22,
+      "symbol": "Rs",
+      "phase_tr": "Dönüş ve Tanınma Evresi",
+      "name_tr": "Yardım ve Kurtulma",
+      "name_en": "Rescue",
+      "description": "Kahraman takipçilerden büyülü engeller (tarak-orman, ayna-deniz) veya yardımcıların desteğiyle kurtulur.",
+      "turkish_folklore_examples": [
+        "Türk Masalları: Arkaya atılan iğnenin dağ, tarağın orman, tuzun deniz olması.",
+        "Köroğlu: Kır At'ın uçurumu aşarak Ayvaz ve Köroğlu'nu kurtarması."
+      ]
+    },
+    {
+      "index": 23,
+      "symbol": "o",
+      "phase_tr": "Dönüş ve Tanınma Evresi",
+      "name_tr": "Kimliğini Gizleyerek (Tanınmadan) Geliş",
+      "name_en": "Unrecognized Arrival",
+      "description": "Kahraman memleketine veya maşukun düğününe derviş, dilenci ya da gezgin ozan kılığında girer.",
+      "turkish_folklore_examples": [
+        "Bamsı Beyrek: Deli Ozan kılığıyla Banıçiçek'in Yaltacık ile yapılacak düğününe gelmesi.",
+        "Aşık Garip: Fakir derviş kılığında düğün meclisine girip saz çalması."
+      ]
+    },
+    {
+      "index": 24,
+      "symbol": "L",
+      "phase_tr": "Dönüş ve Tanınma Evresi",
+      "name_tr": "Asılsız Savlar (Sahte Kahramanın İddiası)",
+      "name_en": "Unfounded Claims",
+      "description": "Düzmece kahraman zaferi veya maşuku hak ettiğini iddia ederek tahta/düğüne talip olur.",
+      "turkish_folklore_examples": [
+        "Bamsı Beyrek: Yaltacık'ın Beyrek öldü diyerek Banıçiçek ile evlenmeye kalkışması.",
+        "Aşık Garip: Şah Veled'in yedi yıl doldu gerekçesiyle Şahsenem ile nikah masasına oturması."
+      ]
+    },
+    {
+      "index": 25,
+      "symbol": "M",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Güç Görev (Zor Sınav)",
+      "name_en": "Difficult Task",
+      "description": "Kahramanın hakikatini kanıtlaması için çözülmesi imkansız görünen bir görev verilir.",
+      "turkish_folklore_examples": [
+        "Kerem ile Aslı: Aslı'nın sırtındaki büyülü kırk düğmeli gömleği çözmek.",
+        "Dede Korkut: Yalancıoğlu'nun geremediği yayı germek, yüzüğü attığı oku vurmak."
+      ]
+    },
+    {
+      "index": 26,
+      "symbol": "N",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Görevin Başarılması",
+      "name_en": "Solution",
+      "description": "Kahraman zorlu görevi zekası, büyülü yardımcısı veya aşkının gücüyle yerine getirir.",
+      "turkish_folklore_examples": [
+        "Bamsı Beyrek: Beyrek'in kendi yayını gerip yüzüğü okla vurması.",
+        "Aşık Garip: Kır At'ın ayak toprağı ile annesinin kör gözlerini açması."
+      ]
+    },
+    {
+      "index": 27,
+      "symbol": "Q",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Tanınma",
+      "name_en": "Recognition",
+      "description": "Kahraman damgası, yüzüğü, sazı ya da okuduğu mahlaslı türkü sayesinde herkesçe tanınır.",
+      "turkish_folklore_examples": [
+        "Aşık Garip: Garip'in sazdaki mahlasını ve hatıra türküsünü söylemesiyle Şahsenem'in onu tanıması.",
+        "Bamsı Beyrek: Beyrek'in parmağındaki nişan yüzüğünü göstermesi."
+      ]
+    },
+    {
+      "index": 28,
+      "symbol": "Ex",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Sahte Kahramanın veya Hainin Ortaya Çıkarılması",
+      "name_en": "Exposure",
+      "description": "Düzmece kahramanın yalanı ve ihaneti meclisin önünde açığa vurulur.",
+      "turkish_folklore_examples": [
+        "Bamsı Beyrek: Yaltacık'ın korkudan kaçıp sazlıkların arasına saklanması.",
+        "Keloğlan: Büyük ağabeylerin korkaklığının padişah huzurunda kanıtlanması."
+      ]
+    },
+    {
+      "index": 29,
+      "symbol": "T",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Biçim Değiştirme (Yeni Görünüm)",
+      "name_en": "Transfiguration",
+      "description": "Kahraman dilenci/derviş kıyafetinden sıyrılır, yeni ve görkemli bir kimliğe bürünür.",
+      "turkish_folklore_examples": [
+        "Keloğlan: Yırtık urbalarını çıkarıp padişah damadı hilatini giymesi.",
+        "Kerem ile Aslı (Trajik Varyant): Kerem'in aşk ateşiyle kül olup maddi bedenden soyutlanması."
+      ]
+    },
+    {
+      "index": 30,
+      "symbol": "U",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Cezalandırma",
+      "name_en": "Punishment",
+      "description": "Saldırgan ve düzmece kahraman adaletin (veya ilahi gazabın) hükmüyle cezalandırılır.",
+      "turkish_folklore_examples": [
+        "Dede Korkut: Yaltacık'ın affedilmesi veya hainlerin kılıçtan geçirilmesi.",
+        "Tahir ile Zühre: İftiracı Arap kölenin ve zalimlerin bedel ödemesi."
+      ]
+    },
+    {
+      "index": 31,
+      "symbol": "W",
+      "phase_tr": "Çözüm ve Taçlanma Evresi",
+      "name_tr": "Evlenme ve Tahta Çıkma (Veya Ebedi Kavuşma)",
+      "name_en": "Wedding / Ascension",
+      "description": "Kahraman maşukuna kavuşur, kırk gün kırk gece düğün yapılır; trajik anlatılarda ise iki sevgilinin mezarda gül/selvi olarak birleşmesiyle denge kurulur.",
+      "turkish_folklore_examples": [
+        "Aşık Garip: Garip ile Şahsenem'in kırk gün kırk gece süren düğünü.",
+        "Tahir ile Zühre (Trajik Varyant): İki mezar arasında biten iki gül fidanı ve araya giren kara çalı."
+      ]
+    }
+  ]
+}

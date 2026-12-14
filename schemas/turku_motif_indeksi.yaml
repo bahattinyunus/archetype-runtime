@@ -1,0 +1,203 @@
+kulliyat: "archetype-runtime"
+sema_adi: "Turk_Halk_Turkuleri_ve_Anlati_Motif_Indeksi"
+versiyon: "1.0.0"
+aciklama: "Anadolu türküleri, uzun havalar, bozlaklar ve halk hikayelerinde tekrar eden değişmez çekirdek motiflerin hiyerarşik veri modeli."
+
+temel_motifler:
+  - kod: "TRK-01"
+    ad: "Gurbet ve Sıla Çatışması"
+    arketipler:
+      - "Gurbetçi / Yolcu (Sürgün veya Rızık Arayıcısı)"
+      - "Sıladaki Bekleyen (Anne, Yar, Yavuklu)"
+      - "Aşılmaz Engel (Dumanlı Dağlar, Irmaklar, Mesafe)"
+    yapisal_akis:
+      - "Ayrılık sebebi (askerlik, yoksulluk, kan davası, sürgün)"
+      - "Yol ve mekanın yabancılaşması (dağlar, duman, geçit vermeyen beller)"
+      - "Haber bekleme / turna veya rüzgar ile selam gönderme"
+      - "Kavuşma umudu veya gurbette ölüm kaygısı"
+    ornek_formuller:
+      - "Şu dağların ardında..."
+      - "Allı turnam bizim ele varırsan..."
+      - "Garip öldü desinler..."
+    ornek_turkuler:
+      - "Allı Turnam"
+      - "Uzun İnce Bir Yoldayım"
+      - "Çarşambayı Sel Aldı"
+      - "Hastane Önünde İncir Ağacı"
+
+  - kod: "TRK-02"
+    ad: "Engellenmiş Aşk (Kavuşamama)"
+    arketipler:
+      - "Aşık (Gezgin / Yanan)"
+      - "Maşuk (Ulaşılmaz / Perdeli)"
+      - "Engelleyici Figür (Zalim bey, katı baba, din/statü farkı, gurbet)"
+      - "Ara Bozan / Münafık (Arap köle, rakip aşık, gammaz)"
+    yapisal_akis:
+      - "Bade içme veya rüyada görme ile başlayan mutlak aşk"
+      - "Toplumsal, ekonomik veya inanç temelli engelin ortaya çıkışı"
+      - "Sınanma, gurbete düşme ve sazla iz sürme"
+      - "Trajik son (ah çekip yanma) ve mezarda gül/servi olarak efsaneleşme"
+    ornek_formuller:
+      - "Yandım Allah yandım..."
+      - "Kırk düğmeli gömlek..."
+      - "Mezarım üstünde iki gül biter..."
+    ornek_turkuler:
+      - "Kerem ile Aslı (Yanarım Aşkın Oduna)"
+      - "Tahir ile Zühre"
+      - "Elif Dedim Be Dedim"
+      - "Mühür Gözlüm"
+
+  - kod: "TRK-03"
+    ad: "Aşık Atışması (Söz Düellosu Protokolü)"
+    arketipler:
+      - "Meydan Açan Aşık (Ayak Veren)"
+      - "Karşılık Veren Rakip (Ayak Tutan)"
+      - "Meclis / Dinleyici Hakemliği"
+    kurallar:
+      - "Ayak (kafiye ve redif) birliği zorunluluğu"
+      - "Soru-cevap ve muamma (bilmece) üzerinden bilgi sınaması"
+      - "Daraltma (lebdeğmez / harf veya kelime kısıtlama)"
+      - "Mahlas (tapşırma) söyleme ile faslın barışçıl kapanışı"
+    ornek_formuller:
+      - "Hoş geldin meclise..."
+      - "Söyle bakalım aşık..."
+      - "Sözüm sana ey ozan..."
+    ornek_turkuler:
+      - "Erzurum ve Kars Fasıl Atışmaları"
+      - "Bende de Bir Hal Var (Karşılıklı Deyişler)"
+
+  - kod: "TRK-04"
+    ad: "Zulme ve Otoriteye Başkaldırı"
+    arketipler:
+      - "Yiğit / Eşkıya / Hak Ozanı"
+      - "Zalim Otorite (Ferman Sahibi, Bey, Paşa)"
+      - "Sığınak (Dağlar, Çamlıbel, Yaylalar)"
+    yapisal_akis:
+      - "Haksızlığa veya sürgün/iskan fermanına maruz kalma"
+      - "Düzenden kopup dağa çıkma (eşiği aşma)"
+      - "Kılıç ve saz ile halk vicdanını temsil etme"
+      - "Şeref kaybı olmadan düşüş veya efsaneleşme"
+    ornek_formuller:
+      - "Ferman padişahınsa dağlar bizimdir..."
+      - "Benden selam olsun Bolu Beyi'ne..."
+      - "Açılın kapılar Şah'a gidelim..."
+    ornek_turkuler:
+      - "Köroğlu Koçaklamaları"
+      - "Kalktı Göç Eyledi Avşar Elleri (Dadaloğlu)"
+      - "Hekimoğlu"
+      - "Pir Sultan Abdal Deyişleri"
+
+  - kod: "TRK-05"
+    ad: "Ölüm, Ağıt ve Trajik Yazgı"
+    arketipler:
+      - "Genç Yaşta Yitirilen Yiğit veya Gelin"
+      - "Ağıt Yakan Anne / Eş / Kız Kardeş"
+      - "Acımasız Doğa veya Kan Davası Yazgısı"
+    yapisal_akis:
+      - "Beklenmedik felaket (sel, kaza, pusu, hastalık)"
+      - "Geride kalan eşyanın (boş beşik, kırık saz, kanlı gömlek) dile gelmesi"
+      - "Ölüme sitem ve doğayla dertleşme"
+      - "Toplumsal hafızaya mühürlenme"
+    ornek_formuller:
+      - "Kızılırmak neyledin allı gelini..."
+      - "Al yeşil giyinmiş gelin..."
+      - "Felek kırdı kolumu kanadımı..."
+    ornek_turkuler:
+      - "Kızılırmak (Allı Gelin)"
+      - "Mihriban / Ağıtlar"
+      - "Çanakkale İçinde"
+      - "Gesi Bağları"
+
+  - kod: "TRK-06"
+    ad: "Doğa ve Haberci Sembolizmi"
+    arketipler:
+      - "Mesaj Taşıyıcı (Turna, Seher Yeli, Akarsu)"
+      - "Sırdaş / Engel (Yüce Dağlar, Duman, Kaya)"
+    yapisal_akis:
+      - "İnsanın dilsiz ve yalnız kalması"
+      - "Doğadaki varlıkların kişileştirilerek elçi kılınması"
+      - "Sıladan haber sorulması ve selam yüklenmesi"
+    ornek_formuller:
+      - "Seher yeli nazlı yare bildir beni..."
+      - "Yüce dağ başında bir koyun meler..."
+      - "Turnam gidersen Mardin'e..."
+    ornek_turkuler:
+      - "Seher Yeli"
+      - "Yüce Dağ Başında Yanar Bir Işık"
+      - "Sarı Gelin"
+
+  - kod: "TRK-07"
+    ad: "Bade İçme, Rüya ve Aşıklığa Erginlenme"
+    arketipler:
+      - "Sıradan Genç (Çırak / Ham Ruh)"
+      - "Pir / Hızır (İnisiyasyon Rehberi)"
+      - "Rüyadaki Maşuk (İdeal İmge)"
+    yapisal_akis:
+      - "Pınar başında, türbede veya mezarlıkta uykuya dalma"
+      - "Üç kadeh bade içme (aşk, pir, yar aşkına)"
+      - "Ağızdan burnundan köpük gelerek bayılma (ölüm-dirim eşiği)"
+      - "Sazı kucaklayıp ilk defa irticalen deyiş söyleme"
+    ornek_formuller:
+      - "Uykuda gördüm bir güzel..."
+      - "Pir elinden bade içtim..."
+      - "Bülbül gibi dile geldim..."
+    ornek_turkuler:
+      - "Aşık Sümmani Hikayesi Deyişleri"
+      - "Ercişli Emrah ile Selvihan"
+
+  - kod: "TRK-08"
+    ad: "İhanet, Hicran ve Sitem"
+    arketipler:
+      - "Vefalı Aşık / Dost"
+      - "Dönek Sevgili / Nankör Dünya"
+    yapisal_akis:
+      - "Verilen sözlerin ve ahdın unutulması"
+      - "Gönül kırgınlığının kinayeli veya yakıcı siteme dönüşmesi"
+      - "İlahi adalete havale veya içine kapanma"
+    ornek_formuller:
+      - "Senin derdin bana yeter..."
+      - "Vefasız yar..."
+      - "Ben yandım eller aldı..."
+    ornek_turkuler:
+      - "Gönül Dağı"
+      - "Küstürdün Gönlümü"
+      - "Yalan Dünya"
+
+  - kod: "TRK-09"
+    ad: "Dünya Malının Geçiciliği ve Hikmet (Nefes / Devriye)"
+    arketipler:
+      - "Yolcu / Derviş"
+      - "Fani Dünya (Kervansaray)"
+      - "Hakikat / Devran"
+    yapisal_akis:
+      - "Dünyevi hırsların, şan ve servetin geçiciliğini gözlemleme"
+      - "Kainatın ve zamanın devrini (devriye) temaşa etme"
+      - "Gönül kırmama ve tevazuya çağrı"
+    ornek_formuller:
+      - "İki kapılı bir handa..."
+      - "Mal sahibi mülk sahibi..."
+      - "Gelen gider konan göçer..."
+    ornek_turkuler:
+      - "Uzun İnce Bir Yoldayım (Aşık Veysel)"
+      - "Dem Bu Demdir (Tekke Nefesleri)"
+      - "Dostum Dostum"
+
+  - kod: "TRK-10"
+    ad: "Askerlik, Yemen ve Seferberlik Hafızası"
+    arketipler:
+      - "Kura Çeken Genç Asker"
+      - "Ağlayan Ana / Yavuklu"
+      - "Dönüşü Olmayan Uzak Cephe (Yemen, Çanakkale, Sarıkamış)"
+    yapisal_akis:
+      - "Redif veya seferberlik emrinin gelişi"
+      - "Tren istasyonu, kışla veya limanda vedalaşma"
+      - "Mektup kesilmesi ve şehadet haberinin ağıta dönüşmesi"
+    ornek_formuller:
+      - "Burası Muş'tur yolu yokuştur..."
+      - "Giden gelmiyor acep nedendir..."
+      - "Kışlalar doldu bugün..."
+    ornek_turkuler:
+      - "Yemen Türküsü (Havada Bulut Yok)"
+      - "Hey Onbeşli"
+      - "Eledim Eledim"
+      - "Çanakkale Türküsü"
