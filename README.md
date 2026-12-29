@@ -251,3 +251,10 @@ Depo içerisinde edebi ve tarihsel metinlerin yapısal analizini yapmak üzere h
 ## Lisans
 
 Bu külliyat, kültürel ve akademik paylaşımı desteklemek amacıyla **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** lisansı ile sunulmuştur. Ayrıntılar için [LICENSE](./LICENSE) dosyasına bakınız.
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
